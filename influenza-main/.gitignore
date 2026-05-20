@@ -1,0 +1,42 @@
+# Ignore compiled Python files
+*.pyc
+*.pyo
+__pycache__/
+
+# Ignore virtual environment
+venv/
+env/
+.virtualenv/
+
+# Ignore database files
+*.sqlite3
+db.sqlite3
+
+# Ignore media and static files
+/media/
+staticfiles/
+static/
+
+# Ignore environment variables and secrets
+.env
+*.log
+config/settings/local.py
+
+# Ignore migrations except __init__.py
+**/migrations/*.py
+!**/migrations/__init__.py
+
+# Ignore IDE/editor specific files
+.idea/
+.vscode/
+*.swp
+
+# Ignore Python package distribution files
+dist/
+build/
+*.egg-info/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+*.pyc
